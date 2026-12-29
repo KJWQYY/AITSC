@@ -20,7 +20,7 @@ MovieNet as an example:
 /data/MovieNet/features/prepare_features.sh
 ```
 ## Model
-https://pan.baidu.com/s/1b0FXuYHjgSS4MJnAdXgRmA Code:4vv6
+https://pan.baidu.com/s/16WqkYg-wADJE4_do3ec6vw Code:5x9v
 ## Train and Evaluate
 ```bash
   python stage_one.py && python stage_two.py
